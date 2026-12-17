@@ -18,19 +18,20 @@
     "Train • Perform • Progress"
   ],
   "nav": [
-    { "label": "Coaching", "href": "#coaching" },
-    { "label": "About", "href": "#about" },
-    { "label": "How it works", "href": "#approach" },
-    { "label": "Contact", "href": "#contact" }
+    { "label": "Coaching", "href": "/#coaching" },
+    { "label": "About", "href": "/#about" },
+    { "label": "How it works", "href": "/#approach" },
+
+    { "label": "Contact", "href": "/#contact" }
   ],
-  "navCta": { "label": "Make an enquiry", "href": "#contact" },
+  "navCta": { "label": "Make an enquiry", "href": "/#contact" },
   "hero": {
     "eyebrow": "Your goals. Your journey.",
     "headline": "Make every session count.",
     "headlineHighlight": "Enjoy the journey.",
     "body": "Personalised online coaching for runners and triathletes. Training shaped around your goals, your experience and the life happening around them.",
     "tagline": "TRAIN  |  PERFORM  |  PROGRESS",
-    "cta": { "label": "Explore coaching", "href": "#coaching" },
+    "cta": { "label": "Explore coaching", "href": "/#coaching" },
     "logo": "/images/logo.jpeg",
     "logoAlt": "Simon Hearnden Coaching logo"
   },
@@ -51,7 +52,7 @@
           "Training feedback and progression reviews",
           "Support shaped around work and life"
         ],
-        "cta": { "label": "Enquire about running", "href": "#contact" }
+        "cta": { "label": "Enquire about running", "href": "/#contact" }
       },
       {
         "icon": "🚴",
@@ -65,7 +66,7 @@
           "TrainingPeaks-based planning",
           "Coaching accepted only within current qualifications, competence and insurance"
         ],
-        "cta": { "label": "Enquire about triathlon", "href": "#contact" }
+        "cta": { "label": "Enquire about triathlon", "href": "/#contact" }
       }
     ]
   },
@@ -113,9 +114,19 @@
       "note": "This opens your email app with your message ready to send. Nothing is stored on this website."
     }
   },
+  "cookieBanner": {
+    "text": "This website uses no tracking cookies. Only the essentials needed to show the site are used.",
+    "link": "Read our cookie policy",
+    "button": "Got it"
+  },
   "footer": {
     "copyright": "Simon Hearnden Coaching",
     "tagline": "TRAIN | PERFORM | PROGRESS",
-    "location": "Online coaching • UK"
+    "location": "Online coaching • UK",
+    "links": [
+      { "label": "Privacy", "href": "/privacy" },
+      { "label": "Cookies", "href": "/cookies" },
+      { "label": "Terms", "href": "/terms" }
+    ]
   }
 }

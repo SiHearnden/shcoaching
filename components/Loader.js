@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { AnimatePresence, motion } from "framer-motion";
+import { AnimatePresence, m } from "framer-motion";
 import { site } from "@/content/site";
 
 // Full-screen loading view: shows the logo until the page has loaded
@@ -31,7 +31,7 @@ export default function Loader() {
   return (
     <AnimatePresence>
       {loading && (
-        <motion.div
+        <m.div
           key="loader"
           exit={{ opacity: 0 }}
           transition={{ duration: 0.6, ease: "easeInOut" }}
@@ -41,12 +41,12 @@ export default function Loader() {
         >
           <div className="relative grid place-items-center">
             {/* soft pulsing ring behind the logo */}
-            <motion.span
+            <m.span
               className="absolute h-36 w-36 rounded-full border-2 border-green/40 md:h-52 md:w-52"
               animate={{ scale: [1, 1.25, 1], opacity: [0.6, 0, 0.6] }}
               transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
             />
-            <motion.img
+            <m.img
               src={site.brand.logo}
               alt={site.brand.logoAlt}
               initial={{ opacity: 0, scale: 0.8 }}
@@ -55,7 +55,7 @@ export default function Loader() {
               className="h-32 w-32 rounded-full bg-black object-contain shadow-[0_0_60px_#25c75b55] md:h-44 md:w-44"
             />
           </div>
-        </motion.div>
+        </m.div>
       )}
     </AnimatePresence>
   );

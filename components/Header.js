@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { AnimatePresence, motion } from "framer-motion";
+import { AnimatePresence, m } from "framer-motion";
 import { site } from "@/content/site";
 
 export default function Header() {
@@ -18,13 +18,13 @@ export default function Header() {
   return (
     <>
       <div className="bg-dark py-2 text-center text-xs text-[#eaf4ec] sm:text-sm">
-        <div className="mx-auto flex w-[min(1120px,92%)] flex-wrap justify-center gap-x-4 gap-y-1 sm:justify-between">
+        <div className="mx-auto flex w-[min(1440px,94%)] flex-wrap justify-center gap-x-4 gap-y-1 sm:justify-between">
           <span>{site.topbar.left}</span>
           <span className="hidden sm:inline">{site.topbar.right}</span>
         </div>
       </div>
 
-      <motion.header
+      <m.header
         initial={{ y: -20, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
         transition={{ duration: 0.5 }}
@@ -35,7 +35,7 @@ export default function Header() {
         }`}
       >
         <div
-          className={`mx-auto flex w-[min(1120px,92%)] items-center justify-between gap-6 transition-all duration-300 ${
+          className={`mx-auto flex w-[min(1440px,94%)] items-center justify-between gap-6 transition-all duration-300 ${
             scrolled ? "min-h-[64px]" : "min-h-[82px]"
           }`}
         >
@@ -89,15 +89,15 @@ export default function Header() {
 
         <AnimatePresence>
           {open && (
-            <motion.nav
+            <m.nav
               initial={{ opacity: 0, height: 0 }}
               animate={{ opacity: 1, height: "auto" }}
               exit={{ opacity: 0, height: 0 }}
               className="overflow-hidden border-t border-line bg-white/95 backdrop-blur md:hidden"
             >
-              <div className="mx-auto flex w-[min(1120px,92%)] flex-col gap-1 py-4">
+              <div className="mx-auto flex w-[min(1440px,94%)] flex-col gap-1 py-4">
                 {site.nav.map((item, i) => (
-                  <motion.a
+                  <m.a
                     key={item.href}
                     initial={{ opacity: 0, x: -12 }}
                     animate={{ opacity: 1, x: 0 }}
@@ -107,7 +107,7 @@ export default function Header() {
                     className="rounded-xl px-3 py-3 font-semibold no-underline hover:bg-soft"
                   >
                     {item.label}
-                  </motion.a>
+                  </m.a>
                 ))}
                 <a
                   href={site.navCta.href}
@@ -117,10 +117,10 @@ export default function Header() {
                   {site.navCta.label}
                 </a>
               </div>
-            </motion.nav>
+            </m.nav>
           )}
         </AnimatePresence>
-      </motion.header>
+      </m.header>
     </>
   );
 }

@@ -1,6 +1,6 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { m } from "framer-motion";
 import FadeIn from "@/components/FadeIn";
 import SectionHead from "@/components/SectionHead";
 import { site } from "@/content/site";
@@ -8,14 +8,14 @@ import { site } from "@/content/site";
 export default function Approach() {
   const a = site.approach;
   return (
-    <section id="approach" className="py-14 md:py-24">
-      <div className="mx-auto w-[min(1120px,92%)]">
+    <section id="approach" className="flex items-center bg-paper py-16 md:py-20">
+      <div className="mx-auto w-[min(1440px,94%)]">
         <SectionHead eyebrow={a.eyebrow} title={a.title} intro={a.intro} />
 
         {/* timeline: the line draws itself as you scroll */}
         <div className="relative grid gap-6 md:grid-cols-3 md:gap-8">
           <div className="absolute left-0 right-0 top-7 hidden h-px overflow-hidden md:block">
-            <motion.div
+            <m.div
               initial={{ scaleX: 0 }}
               whileInView={{ scaleX: 1 }}
               viewport={{ once: true }}

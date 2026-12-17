@@ -5,8 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start",
-    "cms": "decap-server"
+    "start": "next start"
   },
   "dependencies": {
     "@fontsource-variable/inter": "^5.1.0",
@@ -17,7 +16,6 @@
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.0.0",
-    "decap-server": "^3.0.0",
     "postcss": "^8.4.49",
     "tailwindcss": "^4.0.0"
   }

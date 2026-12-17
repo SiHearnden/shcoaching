@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { m } from "framer-motion";
 import { site } from "@/content/site";
 
 // Builds a pre-filled email to Simon. Nothing is sent by the website itself:
@@ -64,13 +65,26 @@ export default function EnquiryForm() {
         {touched && !values.goals.trim() && <span className="mt-1 block text-xs text-red-300">Tell me a little about your goals</span>}
       </label>
 
-      <button
+      <m.button
         type="submit"
-        className="group relative w-full overflow-hidden rounded-full bg-gradient-to-r from-green to-lime px-6 py-3.5 font-extrabold text-[#102016] shadow-[0_8px_22px_#25c75b2b] transition-transform hover:scale-[1.02] active:scale-[0.98]"
+        initial="rest"
+        whileHover="hover"
+        whileTap={{ scale: 0.97 }}
+        variants={{ rest: { scale: 1 }, hover: { scale: 1.03 } }}
+        transition={{ type: "spring", stiffness: 320, damping: 22 }}
+        className="relative w-full overflow-hidden rounded-full bg-gradient-to-r from-green to-lime px-6 py-3.5 font-extrabold text-[#102016] shadow-[0_8px_22px_#25c75b2b]"
       >
         <span className="relative z-10">{site.contact.buttonLabel}</span>
-        <span className="absolute inset-0 -translate-x-full bg-white/30 transition-transform duration-700 group-hover:translate-x-full" />
-      </button>
+        <m.span
+          aria-hidden
+          className="pointer-events-none absolute inset-y-0 left-0 w-1/3 bg-gradient-to-r from-transparent via-white/50 to-transparent"
+          style={{ skewX: -20 }}
+          variants={{
+            rest: { x: "-120%", transition: { duration: 0 } },
+            hover: { x: "260%", transition: { duration: 0.8, ease: "easeOut" } },
+          }}
+        />
+      </m.button>
       <p className="text-center text-xs text-white/50">{f.note}</p>
     </form>
   );

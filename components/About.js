@@ -4,8 +4,8 @@ import { site } from "@/content/site";
 export default function About() {
   const a = site.about;
   return (
-    <section id="about" className="bg-soft py-14 md:py-20">
-      <div className="mx-auto grid w-[min(1120px,92%)] items-center gap-12 md:grid-cols-[0.9fr_1.1fr]">
+    <section id="about" className="flex items-center bg-soft py-16 md:py-20">
+      <div className="mx-auto grid w-[min(1440px,94%)] items-center gap-12 md:grid-cols-[0.9fr_1.1fr]">
         <FadeIn>
           {a.photo ? (
             <img src={a.photo} alt={a.photoHeading} className="h-full min-h-[240px] w-full rounded-3xl object-cover shadow-xl md:min-h-[340px]" />
@@ -24,7 +24,7 @@ export default function About() {
             <div className="text-[0.78rem] font-extrabold uppercase tracking-[0.18em] text-green-dark">
               {a.eyebrow}
             </div>
-            <h2 className="mb-4 mt-2 text-[clamp(2rem,3vw,2.8rem)] font-extrabold leading-[1.1] tracking-[-0.035em]">
+            <h2 className="mb-4 mt-2 text-[clamp(2.5rem,5vw,4.5rem)] font-extrabold leading-[1.1] tracking-[-0.035em]">
               {a.title}
             </h2>
             <p className="text-[1.06rem] text-muted">{a.lead}</p>

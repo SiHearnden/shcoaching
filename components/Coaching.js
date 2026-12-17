@@ -6,8 +6,8 @@ import { site } from "@/content/site";
 export default function Coaching() {
   const c = site.coaching;
   return (
-    <section id="coaching" className="py-14 md:py-24">
-      <div className="mx-auto w-[min(1120px,92%)]">
+    <section id="coaching" className="flex items-center bg-paper py-16 md:py-20">
+      <div className="mx-auto w-[min(1440px,94%)]">
         <SectionHead eyebrow={c.eyebrow} title={c.title} intro={c.intro} />
 
         <div className="grid gap-6 md:grid-cols-2">

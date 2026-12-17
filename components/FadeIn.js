@@ -1,11 +1,11 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { m } from "framer-motion";
 
 // Wrap any block in <FadeIn> to make it slide up and fade in when scrolled into view.
 export default function FadeIn({ children, delay = 0, y = 28, className = "" }) {
   return (
-    <motion.div
+    <m.div
       initial={{ opacity: 0, y }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-80px" }}
@@ -13,6 +13,6 @@ export default function FadeIn({ children, delay = 0, y = 28, className = "" }) 
       className={className}
     >
       {children}
-    </motion.div>
+    </m.div>
   );
 }

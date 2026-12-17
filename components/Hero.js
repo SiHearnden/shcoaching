@@ -1,7 +1,8 @@
 "use client";
 
-import { motion, useMotionValue, useSpring, useTransform } from "framer-motion";
+import { m, useMotionValue, useSpring, useTransform } from "framer-motion";
 import { site } from "@/content/site";
+import Marquee from "@/components/Marquee";
 
 const container = {
   hidden: {},
@@ -36,13 +37,13 @@ export default function Hero() {
       id="home"
       onMouseMove={onMove}
       onMouseLeave={onLeave}
-      className="relative overflow-hidden bg-dark py-14 text-white md:py-24"
+      className="relative flex min-h-[calc(100dvh-120px)] items-center overflow-hidden bg-dark pb-28 pt-12 text-white md:pb-24 md:pt-10"
     >
       {/* animated gradient mesh */}
       <div className="pointer-events-none absolute inset-0 opacity-90">
-        <div className="absolute -left-20 top-0 h-[28rem] w-[28rem] rounded-full bg-green/30 blur-[120px] animate-float" />
-        <div className="absolute right-0 top-10 h-[24rem] w-[24rem] rounded-full bg-lime/20 blur-[120px] animate-float [animation-delay:2s]" />
-        <div className="absolute bottom-0 left-1/3 h-[20rem] w-[20rem] rounded-full bg-emerald-700/40 blur-[100px] animate-float [animation-delay:4s]" />
+        <m.div animate={{ y: [0, -14, 0] }} transition={{ duration: 6, ease: "easeInOut", repeat: Infinity }} className="absolute -left-20 top-0 h-[28rem] w-[28rem] rounded-full bg-green/30 blur-[120px]" />
+        <m.div animate={{ y: [0, -14, 0] }} transition={{ duration: 6, ease: "easeInOut", repeat: Infinity, delay: 2 }} className="absolute right-0 top-10 h-[24rem] w-[24rem] rounded-full bg-lime/20 blur-[120px]" />
+        <m.div animate={{ y: [0, -14, 0] }} transition={{ duration: 6, ease: "easeInOut", repeat: Infinity, delay: 4 }} className="absolute bottom-0 left-1/3 h-[20rem] w-[20rem] rounded-full bg-emerald-700/40 blur-[100px]" />
       </div>
       <div
         className="pointer-events-none absolute inset-0 opacity-[0.07]"
@@ -52,9 +53,9 @@ export default function Hero() {
         }}
       />
 
-      <div className="relative mx-auto grid w-[min(1120px,92%)] items-center gap-12 md:grid-cols-[1.1fr_0.9fr]">
-        <motion.div variants={container} initial="hidden" animate="show">
-          <motion.div variants={item}>
+      <div className="relative mx-auto grid w-[min(1440px,94%)] items-center gap-12 md:grid-cols-[1.1fr_0.9fr]">
+        <m.div variants={container} initial="hidden" animate="show">
+          <m.div variants={item}>
             <span className="inline-flex items-center gap-2 rounded-full border border-lime/30 bg-lime/10 px-4 py-1.5 text-xs font-extrabold uppercase tracking-[0.18em] text-lime">
               <span className="relative flex h-2 w-2">
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-lime opacity-75" />
@@ -62,58 +63,78 @@ export default function Hero() {
               </span>
               {h.eyebrow}
             </span>
-          </motion.div>
+          </m.div>
 
-          <motion.h1
+          <m.h1
             variants={item}
-            className="my-6 text-[clamp(2.4rem,5.6vw,5rem)] font-extrabold leading-[1.02] tracking-[-0.05em]"
+            className="my-[2.5dvh] text-[clamp(2.25rem,min(11vw,7vh),7rem)] font-extrabold leading-[0.98] tracking-[-0.05em] md:my-[2vh]"
           >
             {h.headline}{" "}
-            <span className="bg-gradient-to-r from-lime via-green to-lime bg-[length:200%_auto] bg-clip-text text-transparent animate-shimmer">
+            <m.span
+              animate={{ backgroundPosition: ["0% 50%", "200% 50%"] }}
+              transition={{ duration: 4, ease: "linear", repeat: Infinity }}
+              className="bg-gradient-to-r from-lime via-green to-lime bg-[length:200%_auto] bg-clip-text text-transparent"
+            >
               {h.headlineHighlight}
-            </span>
-          </motion.h1>
+            </m.span>
+          </m.h1>
 
-          <motion.p variants={item} className="max-w-xl text-base leading-relaxed text-white/70 md:text-lg">
+          <m.p variants={item} className="max-w-xl text-base leading-relaxed text-white/70 md:text-lg">
             {h.body}
-          </motion.p>
+          </m.p>
 
-          <motion.div variants={item} className="my-7 text-sm font-black tracking-[0.14em] text-lime/90 md:text-base">
+          <m.div variants={item} className="my-[2dvh] text-sm font-black tracking-[0.14em] text-lime/90 md:my-7 md:text-base">
             {h.tagline}
-          </motion.div>
+          </m.div>
 
-          <motion.div variants={item} className="flex flex-wrap gap-3">
-            <a
+          <m.div variants={item} className="flex flex-wrap gap-3">
+            <m.a
               href={h.cta.href}
-              className="group relative overflow-hidden rounded-full bg-gradient-to-r from-green to-lime px-6 py-3.5 font-extrabold text-[#102016] no-underline shadow-[0_10px_30px_#25c75b40] transition-transform hover:scale-105"
+              initial="rest"
+              whileHover="hover"
+              whileTap={{ scale: 0.97 }}
+              variants={{ rest: { scale: 1 }, hover: { scale: 1.05 } }}
+              transition={{ type: "spring", stiffness: 320, damping: 22 }}
+              className="relative inline-block overflow-hidden rounded-full bg-gradient-to-r from-green to-lime px-6 py-3.5 font-extrabold text-[#102016] no-underline shadow-[0_10px_30px_#25c75b40]"
             >
               <span className="relative z-10">{h.cta.label}</span>
-              <span className="absolute inset-0 -translate-x-full bg-white/30 transition-transform duration-700 group-hover:translate-x-full" />
-            </a>
+              <m.span
+                aria-hidden
+                className="pointer-events-none absolute inset-y-0 left-0 w-1/3 bg-gradient-to-r from-transparent via-white/50 to-transparent"
+                style={{ skewX: -20 }}
+                variants={{
+                  rest: { x: "-120%", transition: { duration: 0 } },
+                  hover: { x: "260%", transition: { duration: 0.8, ease: "easeOut" } },
+                }}
+              />
+            </m.a>
             <a
               href="#approach"
               className="rounded-full border border-white/20 bg-white/5 px-6 py-3.5 font-bold text-white no-underline backdrop-blur transition hover:border-lime hover:text-lime"
             >
               How it works
             </a>
-          </motion.div>
-        </motion.div>
+          </m.div>
+        </m.div>
 
-        <motion.div
+        <m.div
           initial={{ opacity: 0, scale: 0.85, rotate: -4 }}
           animate={{ opacity: 1, scale: 1, rotate: 0 }}
           transition={{ duration: 1, ease: "easeOut", delay: 0.2 }}
           className="flex justify-center [perspective:1000px]"
         >
-          <motion.div style={{ rotateX, rotateY }} className="relative">
+          <m.div style={{ rotateX, rotateY }} className="relative">
             <div className="absolute inset-0 -z-10 rounded-full bg-gradient-to-tr from-green/40 to-lime/30 blur-3xl" />
             <img
               src={h.logo}
               alt={h.logoAlt}
-              className="w-[min(72%,420px)] rounded-full shadow-[0_30px_80px_#000a] ring-1 ring-white/10 animate-float md:w-[min(100%,420px)]"
+              className="hidden w-[min(72%,420px)] rounded-full shadow-[0_30px_80px_#000a] ring-1 ring-white/10 animate-float md:block md:w-[min(100%,min(560px,56vh))] xl:w-[min(100%,min(640px,60vh))]"
             />
-          </motion.div>
-        </motion.div>
+          </m.div>
+        </m.div>
+      </div>
+      <div className="absolute inset-x-0 bottom-0">
+        <Marquee />
       </div>
     </section>
   );
