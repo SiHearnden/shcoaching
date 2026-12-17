@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Website content editor</title>
+  </head>
+  <body>
+    <!-- Everything here is served from this project, so the editor works offline. -->
+    <script>
+      // Let us register the preview before the editor starts.
+      window.CMS_MANUAL_INIT = true;
+    </script>
+    <script src="/admin/react.min.js"></script>
+    <script src="/admin/decap-cms.js"></script>
+    <script src="/admin/preview.js"></script>
+    <script>
+      window.CMS.init();
+    </script>
+  </body>
+</html>

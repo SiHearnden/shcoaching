@@ -1,0 +1,121 @@
+{
+  "brand": {
+    "name": "SIMON HEARNDEN",
+    "tagline": "COACHING",
+    "logo": "/images/logo.jpeg",
+    "logoAlt": "Simon Hearnden Coaching SHC logo"
+  },
+  "topbar": {
+    "left": "Personalised online coaching • Running & triathlon",
+    "right": "Friendly support. Thoughtful training. Real progress."
+  },
+  "marquee": [
+    "Personalised coaching",
+    "Running",
+    "Triathlon",
+    "VDOT-informed pacing",
+    "TrainingPeaks planning",
+    "Train • Perform • Progress"
+  ],
+  "nav": [
+    { "label": "Coaching", "href": "#coaching" },
+    { "label": "About", "href": "#about" },
+    { "label": "How it works", "href": "#approach" },
+    { "label": "Contact", "href": "#contact" }
+  ],
+  "navCta": { "label": "Make an enquiry", "href": "#contact" },
+  "hero": {
+    "eyebrow": "Your goals. Your journey.",
+    "headline": "Make every session count.",
+    "headlineHighlight": "Enjoy the journey.",
+    "body": "Personalised online coaching for runners and triathletes. Training shaped around your goals, your experience and the life happening around them.",
+    "tagline": "TRAIN  |  PERFORM  |  PROGRESS",
+    "cta": { "label": "Explore coaching", "href": "#coaching" },
+    "logo": "/images/logo.jpeg",
+    "logoAlt": "Simon Hearnden Coaching logo"
+  },
+  "coaching": {
+    "eyebrow": "Coaching that fits you",
+    "title": "Two disciplines. One personal approach.",
+    "intro": "Whether you're building confidence as a runner or preparing for a triathlon, the aim is the same: a clear plan, sensible progression and support along the way.",
+    "cards": [
+      {
+        "icon": "🏃",
+        "pill": "Running coaching",
+        "limited": false,
+        "title": "Run stronger. Run smarter.",
+        "body": "Individual online running coaching for a range of abilities and ambitions, from building consistency to working towards a new personal best.",
+        "points": [
+          "Personalised, structured training",
+          "VDOT-informed pace guidance",
+          "Training feedback and progression reviews",
+          "Support shaped around work and life"
+        ],
+        "cta": { "label": "Enquire about running", "href": "#contact" }
+      },
+      {
+        "icon": "🚴",
+        "pill": "Selective availability during qualification",
+        "limited": true,
+        "title": "Bring your triathlon goals together.",
+        "body": "Triathlon coaching enquiries are welcome. During my further qualification period, places will be limited and any coaching will be considered individually.",
+        "points": [
+          "Swim, bike and run planning",
+          "Structured training and review",
+          "TrainingPeaks-based planning",
+          "Coaching accepted only within current qualifications, competence and insurance"
+        ],
+        "cta": { "label": "Enquire about triathlon", "href": "#contact" }
+      }
+    ]
+  },
+  "about": {
+    "eyebrow": "A little about Simon",
+    "title": "Coaching with purpose, perspective and encouragement.",
+    "lead": "I believe good coaching is about more than writing sessions. It's about understanding the person behind the training, setting realistic goals and helping each athlete make steady, sustainable progress.",
+    "body": "My approach is structured but flexible, supportive but honest. Training should challenge you, fit around your commitments and leave room to enjoy the sport.",
+    "photo": null,
+    "photoHeading": "A coach who understands real life.",
+    "photoCaption": "Replace this panel with a favourite coaching, running or triathlon photograph.",
+    "values": [
+      { "title": "Individual", "text": "Your plan reflects your goals and starting point." },
+      { "title": "Progressive", "text": "Build consistency before chasing bigger gains." },
+      { "title": "Supportive", "text": "Open communication and regular feedback." }
+    ]
+  },
+  "approach": {
+    "eyebrow": "Simple, clear, personal",
+    "title": "How coaching works",
+    "intro": "A straightforward process that starts with a conversation, not a sales pitch.",
+    "steps": [
+      { "num": "01", "title": "Let's talk", "text": "Tell me about your experience, goals, availability and what you're looking for from a coach." },
+      { "num": "02", "title": "Build your plan", "text": "We'll agree a suitable approach and shape training around your current ability and everyday commitments." },
+      { "num": "03", "title": "Review and progress", "text": "We'll review how training is going, learn from the data and adjust as you develop." }
+    ],
+    "tools": ["Running: VDOT-informed training", "Triathlon: TrainingPeaks", "Online coaching"]
+  },
+  "contact": {
+    "eyebrow": "Start with a conversation",
+    "title": "Tell me what you're working towards.",
+    "intro": "Whether you have a clear race goal or simply want to become more consistent, get in touch. We can talk through your ambitions and whether my coaching is the right fit.",
+    "pricing": "Shared following an initial enquiry, so we can discuss the level of support that suits your needs.",
+    "boxTitle": "Make an enquiry",
+    "boxText": "Email is the best place to start. Include the discipline you're interested in and a little about your goals.",
+    "email": "imonhearndencoaching@gmail.com",
+    "instagram": {
+      "url": "",
+      "label": "Instagram profile link to be added before publishing"
+    },
+    "buttonLabel": "Send enquiry",
+    "form": {
+      "subjectPrefix": "Coaching enquiry",
+      "disciplines": ["Running coaching", "Triathlon coaching", "Not sure yet"],
+      "note": "This opens your email app with your message ready to send. Nothing is stored on this website."
+    }
+  },
+  "footer": {
+    "copyright": "Simon Hearnden Coaching",
+    "tagline": "TRAIN | PERFORM | PROGRESS",
+    "location": "Online coaching • UK"
+  }
+}
